@@ -1,0 +1,29 @@
+---
+import DefaultLayout from '../layouts/DefaultLayout.astro'
+import Feature from '../components/Feature.astro'
+import KvitStart from '../components/KvitStart.astro'
+---
+
+<DefaultLayout title="Home">
+  <KvitStart />
+  <section class="my-12">
+    <div class="space-content container">
+      <h1>This years theme: The human behind AI</h1>
+      <p class="text-2xl">As AI systems become increasingly integrated into our daily routines, how do human elements shape, and interact with, these technologies? How can we ensure that the cognitive processes involved in AI development reflect our values and ethics? In line with the theme, we will try to understand how human cognition, creativity, and empathy are mirrored in and influenced by AI systems. Join us as we investigate theories of how human intelligence informs AI and how AI, in turn, redefines our understanding of the human mind.</p>
+      <p></p>
+    </div>
+    <div class="container">
+      <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-3">
+        <Feature icon="mdi:map" title="Where?">
+          Kårhuset Kollektivet. Ågatan 55, 582 22 Linköping.
+        </Feature>
+        <Feature icon="mdi:clock" title="When?">
+          Thursday October 17th. The conference will start around 9 to 10 am and will conclude around 4 to 5 pm.
+        </Feature>
+        <Feature icon="mdi:money" title="Cost?">
+          Coming soon!
+        </Feature>
+      </div>
+    </div>
+  </section>
+</DefaultLayout>
