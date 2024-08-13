@@ -6,7 +6,7 @@ before_script:
   - npm install
 
 pages:
-  stage: deploy-prod
+  stage: deploy
   script:
     # Specify the steps involved to build your app here
     - npm run build
