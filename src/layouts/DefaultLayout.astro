@@ -6,7 +6,7 @@ import Footer from '../components/Footer.astro'
 import KvitHeader from '../components/KvitHeader.astro'
 
 const {
-  title = 'KVIT2024',
+  title = 'KVIT',
   description = 'A conference for cognitive science enthusiasts.',
   url,
   image = '/biglogolight.jpg',
@@ -21,7 +21,10 @@ const {
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
 
     <!-- favicon -->
-    <link rel="icon" type="image/svg+xml" href="/tinylogo.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <SiteMeta
       title={title}
