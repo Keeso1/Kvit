@@ -223,8 +223,9 @@ import { Image } from 'astro:assets'
   #main-navigation {
     > .container {
       display: flex;
-      justify-content: space-evenly;
+      justify-content: space-between;
       flex-wrap: wrap;
+      max-width: fit-content;
     }
 
     &.is-desktop {
@@ -252,11 +253,11 @@ import { Image } from 'astro:assets'
           display: block;
         }
       }
-
+    
       .desktop-menu {
         visibility: hidden;
         z-index: -99;
-        position: relative;
+        position: absolute;
         left: 0;
       }
 
@@ -268,7 +269,7 @@ import { Image } from 'astro:assets'
     .wrapper {
       display: flex;
       align-items: center;
-      justify-content: space-evenly;
+      justify-content: space-between;
       gap: 1rem;
     }
 
@@ -280,6 +281,7 @@ import { Image } from 'astro:assets'
 
         a,
         button {
+          display: flex;
           text-decoration: none;
           font-size: 1.125rem;
           line-height: 1.6875rem;
@@ -292,7 +294,7 @@ import { Image } from 'astro:assets'
         .has-dropdown > button:focus {
           text-decoration: underline;
           text-decoration-thickness: 1px;
-          text-decoration-style: wavy;
+          text-decoration-style: solid;
           text-underline-offset: 7px;
         }
 
@@ -304,7 +306,7 @@ import { Image } from 'astro:assets'
 
     .mobile-menu {
       flex-basis: 100%;
-      padding: 2rem 0;
+      padding: 1rem 0;
 
       > ul {
         flex-direction: column;
@@ -317,8 +319,8 @@ import { Image } from 'astro:assets'
 
       a,
       button {
-        display: block;
-        width: 100%;
+        display: inline-block;
+        width: 50%;
         padding: 0.5rem 0;
       }
     }
@@ -386,6 +388,7 @@ import { Image } from 'astro:assets'
   }
 
   .darkmode-toggle {
+    display: flex;
     padding: 0;
     border: none;
 
