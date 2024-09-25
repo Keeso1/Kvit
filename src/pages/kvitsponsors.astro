@@ -1,0 +1,27 @@
+---
+import ContentMedia from '../components/ContentMedia.astro'
+import DefaultLayout from '../layouts/DefaultLayout.astro'
+import { Icon } from 'astro-icon/components'
+import { Media } from 'accessible-astro-components'
+---
+
+<DefaultLayout title="Accessible Components">
+  <section class="my-12" style="background: linear-gradient(315deg, var(--primary-300) 25%, var(--secondary-500)); padding: 20px;">
+    <div class="space-content container">
+      <h3 class="flex items-center justify-center">Sponsors</h3>
+      <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-2">
+        <div class="flex items-center justify-center">
+          <Media
+              class="rounded-lg"
+              src="/Fodina_logo_main_CMYK.jpg"
+            />
+        </div>  
+        <div class="space-content container">
+          <p>Fodina offers tools and services for building, maintaining, and using terminology to improve our customers' enterprise language.</p>
+          <p>We are a spin-off company from the Department of Computer and Information Science at Linköping University. Our team members have experience from industry and academic research in the fields of language technology and AI. We've been doing what we do for over 20 years, so you can be sure that language technology is not just the latest trend to us – it's our core.</p>
+          <p>Our expertise lies in solving complex and customer-specific terminology challenges. We help our industry-leading customers reduce translation costs, improve content quality, and strengthen their brand voice across all communication channels.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</DefaultLayout>
