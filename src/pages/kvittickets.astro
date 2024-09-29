@@ -1,0 +1,29 @@
+---
+import ContentMedia from '../components/ContentMedia.astro'
+import DefaultLayout from '../layouts/DefaultLayout.astro'
+import { Icon } from 'astro-icon/components'
+import { Media } from 'accessible-astro-components'
+---
+
+<DefaultLayout title="Accessible Components">
+  <section class="my-12" style="background: linear-gradient(315deg, var(--primary-300) 25%, var(--secondary-500)); padding: 20px;">
+    <div class="space-content container">
+      <h3 class="flex items-center justify-center">Tickets</h3>
+      <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-2">
+        <div class="flex items-center justify-center">
+          <a class="button has-icon" href="https://link.orbiapp.io/JGox">
+            <Icon name="ion:ticket"  />
+            Buy tickets
+          </a>
+        </div>  
+        <div class="space-content container">
+          <h4>Not a student? Follow this guide!</h4>
+          <a class="button has-icon color-secondary" href="https://drive.google.com/file/d/1fCHeOGXUtqgBORZs7iVprAy1DnXPF2-0/view?usp=sharing">
+            <Icon name="ion:help"  />
+            Orbi guide
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</DefaultLayout>

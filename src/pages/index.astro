@@ -3,6 +3,7 @@ import DefaultLayout from '../layouts/DefaultLayout.astro'
 import Feature from '../components/Feature.astro'
 import KvitStart from '../components/KvitStart.astro'
 import { Media } from 'accessible-astro-components'
+import ContentMedia from '../components/ContentMedia.astro'
 ---
 
 <DefaultLayout title="KVIT">
@@ -16,7 +17,7 @@ import { Media } from 'accessible-astro-components'
     <div class="space-content container">
       <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-3">
         <Feature icon="mdi:map" title="Where?">
-          C-huset, Campus Valla. Linköping.
+          C4 C-huset, Campus Valla. Linköping.
         </Feature>
         <Feature icon="mdi:clock" title="When?">
           Thursday October 17th. The conference will start around 9 to 10 am and will conclude around 4 to 5 pm.
@@ -31,17 +32,39 @@ import { Media } from 'accessible-astro-components'
     <div class="space-content container">
       <h2 class="flex items-center justify-center">The lectures on the day</h2>
       <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-2 border-2 border-secondary p-4">
-        <h3 class="flex items-center justify-center">Jonas Ivarsson</h3>
-          <div class="space-content container">
-            <h4>Being Human Among Intelligent Machines</h4>
-            <p>
-              This lecture by Jonas Ivarsson explores the evolving relationship between humans and technology, focusing on the transformative impact of artificial intelligence. 
-              It examines how technological advances have historically reshaped human life, from manual labor to cognitive work, and argues that AI represents an unprecedented shift by automating intellectual and creative tasks. 
-              It discusses the potential for AI to bring about profound societal changes, emphasizing both the opportunities for improved global well-being and the risks of inequality, dependency, and loss of human agency. 
-              Ultimately, the lecture advocates for a human-centered approach to AI that ensures equitable access and meaningful engagement, empowering individuals to develop as autonomous and self-determined beings.
-            </p>
-            <a href="/KvitSpeakers">Read more about Jonas!</a>
-          </div>
+        <div class="space-content container">
+          <h3 class="flex items-center justify-center">Jonas Ivarsson</h3>
+          <Media
+                class="rounded-lg"
+                src="/Jonas.jpg"
+              />
+        </div>
+        <div class="space-content container">
+          <h4>Being Human Among Intelligent Machines</h4>
+          <p>
+            This lecture by Jonas Ivarsson explores the evolving relationship between humans and technology, focusing on the transformative impact of artificial intelligence. 
+            It examines how technological advances have historically reshaped human life, from manual labor to cognitive work, and argues that AI represents an unprecedented shift by automating intellectual and creative tasks. 
+            It discusses the potential for AI to bring about profound societal changes, emphasizing both the opportunities for improved global well-being and the risks of inequality, dependency, and loss of human agency. 
+            Ultimately, the lecture advocates for a human-centered approach to AI that ensures equitable access and meaningful engagement, empowering individuals to develop as autonomous and self-determined beings.
+          </p>
+          <a href="/KvitSpeakers">Read more about Jonas!</a>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-2 border-2 border-secondary p-4">
+        <div class="space-content container">
+          <h3 class="flex items-center justify-center">Olle Häggström</h3>
+          <Media
+                class="rounded-lg"
+                src="/Olle.jpg"
+              />
+        </div>
+        <div class="space-content container">
+          <h4>Navigating AI Risks: A Human Perspective</h4>
+          <p>
+            This talk will start from a critical discussion of the human-in-the-loop ideal in how we interact with future advanced AI, and then move on towards a broader discussion of the opportunities and the risks involved in creating such AI, as well as what we can do to steer towards a happy outcome for humanity.
+          </p>
+          <a href="/KvitSpeakers">Read more about Olle!</a>
+        </div>
       </div>
     </div>
   </section>
