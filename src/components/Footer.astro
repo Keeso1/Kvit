@@ -5,32 +5,19 @@ import sponsor2 from '../assets/img/pepsi_spons.png'
 import { Icon } from 'astro-icon/components'
 import { Image } from 'astro:assets'
 import Counter from '../components/Counter.astro'
-import { Media } from 'accessible-astro-components'
 const currentYear = new Date().getFullYear()
 ---
     
 <footer>
   <!-- Sponsor Section -->
-  <div class="sponsor-section" style="background: linear-gradient(315deg, var(--primary-300) 25%, var(--secondary-500)); padding: 20px;">
+  <div class="sponsor-section">
     <h2>Our Sponsors</h2>
-    <div class="sponsors grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-2">
-      <a href="https://fodina.se" class="flex items-center gap-0 !no-underline max-w-72">
-        <Media
-            class="rounded-lg"
-            src="/Fodina_logo_main_CMYK.jpg"
-          />
+    <div class="sponsors">
+      <a href="/" class="flex items-center gap-0 !no-underline">
+        <Icon name="ion:add-circle" class="sponsor-icon" />
       </a>
-      <a href="https://akademssr.se" class="flex items-center gap-0 !no-underline max-w-72">
-        <Media
-            class="rounded-lg"
-            src="/AkademikerfSSR.jpg"
-          />
-      </a>
-      <a href="https://liu.se/organisation/liu/filfak" class="flex items-center gap-0 !no-underline max-w-72">
-        <Media
-            class="rounded-lg"
-            src="/Filfak.png"
-          />
+      <a href="/" class="flex items-center gap-0 !no-underline">
+        <Icon name="ion:american-football" class="sponsor-icon" />
       </a>
       <!-- Add more sponsors as needed -->
     </div>
