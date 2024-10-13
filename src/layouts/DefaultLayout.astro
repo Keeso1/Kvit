@@ -11,6 +11,7 @@ const {
   url,
   image = '/biglogolight.jpg',
   author = 'Isac Lindh',
+  footer
 } = Astro.props
 ---
 
@@ -41,9 +42,9 @@ const {
     <main id="main-content" transition:animate="fade">
       <slot />
     </main>
-    <!--
-    <Footer />
-    -->
+    
+    {footer !== 'hidden' && <Footer />}
+    
     <style lang="scss" is:global>
       // theme settings
       :root {
