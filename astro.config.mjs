@@ -10,5 +10,6 @@ export default defineConfig({
   integrations: [mdx(), icon(), tailwind({
     applyBaseStyles: false,
   }), compress()],
-  site: 'https://kvit.kogvet.se'
+  site: 'https://kvit.kogvet.se',
+  outDir: 'kvit_dist'
 })
